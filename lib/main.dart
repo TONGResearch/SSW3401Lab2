@@ -1,10 +1,9 @@
 import 'package:flutter/material.dart';
 
 import 'screens/app_shell.dart';
+import 'styles/app_styles.dart';
 
-void main() {
-  runApp(const TicketApp());
-}
+void main() => runApp(const TicketApp());
 
 class TicketApp extends StatelessWidget {
   const TicketApp({super.key});
@@ -12,16 +11,16 @@ class TicketApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'My tickets',
+      title: 'Book Tickets',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         useMaterial3: false,
-        scaffoldBackgroundColor: Colors.white,
+        scaffoldBackgroundColor: AppColors.background,
+        colorScheme: ColorScheme.fromSeed(seedColor: AppColors.blue),
         appBarTheme: const AppBarTheme(
-          backgroundColor: Colors.white,
-          foregroundColor: Color(0xFF24262B),
+          backgroundColor: AppColors.background,
+          foregroundColor: AppColors.ink,
           elevation: 0,
-          centerTitle: true,
         ),
       ),
       home: const AppShell(),

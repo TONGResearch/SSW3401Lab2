@@ -1,5 +1,5 @@
 name: ssw3401_lab2
-description: SSW3401 Lab 2 Flutter GUI app.
+description: SSW3401 Flutter ticket booking app.
 publish_to: none
 version: 1.0.0+1
 
@@ -19,3 +19,6 @@ flutter:
   uses-material-design: true
   assets:
     - assets/images/logo.png
+    - assets/images/hotel_pool.png
+    - assets/images/hotel_city.png
+    - assets/images/hotel_mountain.png

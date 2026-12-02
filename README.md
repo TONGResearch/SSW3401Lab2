@@ -1,20 +1,18 @@
-# SSW3401 Lab 2 — Understanding the Basics of Flutter GUI
+# SSW3401 Lab 3 — Understanding Advanced Flutter GUI
 
-Flutter app for the course video's GUI section through the image example.
+This project continues the Lab 2 Flutter booking app. It follows the course video's section from 03:03:00 onward: flight search, reusable ticket cards, ticket details, hotel cards, hotel search and grid results, and a scrollable hotel detail screen.
 
 ## Run
 
-1. Open this folder in Android Studio and start an emulator or connect a phone.
-2. Run `flutter pub get` and `flutter run`.
-3. Tap the four navigation icons to switch screens.
+Open this folder in Android Studio. Run `flutter pub get`, start an Android emulator, and run `flutter run`.
 
-## What is included
+## Try the app
 
-- `lib/main.dart` sets up the `MaterialApp`.
-- `lib/screens/app_shell.dart` uses `setState` to switch between four tabs.
-- `lib/screens/home_screen.dart` builds the header with `Row` and `Column`.
-- `lib/styles/app_styles.dart` contains shared text styles.
-- `assets/images/logo.png` is a custom plane icon displayed with `AssetImage`.
-- Search, Tickets, and Profile are placeholder screens at this point in the video.
+- Home: browse upcoming flights and hotels, then tap a card for details.
+- Search: switch between airline tickets and hotels. Search by city or airport code.
+- Tickets: switch between upcoming and previous trips; tap a flight for its ticket details.
+- Hotels: open the full list from Home, then tap a hotel for its detail page.
 
-Reference video: [Flutter Course for Absolute Beginners](https://www.youtube.com/watch?v=DsTMhjaRQws).
+The three hotel photos were generated specifically for this student demo. Flight and hotel listings are local sample data in `lib/data/travel_data.dart`, so searches work offline.
+
+Reference: [Course Flutter video](https://www.youtube.com/watch?v=DsTMhjaRQws)
